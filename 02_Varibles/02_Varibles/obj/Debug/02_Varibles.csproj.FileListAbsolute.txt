@@ -1,0 +1,7 @@
+C:\Users\PC\OneDrive\Documents\Visual Studio 2021\02_Varibles\02_Varibles\bin\Debug\02_Varibles.exe.config
+C:\Users\PC\OneDrive\Documents\Visual Studio 2021\02_Varibles\02_Varibles\bin\Debug\02_Varibles.exe
+C:\Users\PC\OneDrive\Documents\Visual Studio 2021\02_Varibles\02_Varibles\bin\Debug\02_Varibles.pdb
+C:\Users\PC\OneDrive\Documents\Visual Studio 2021\02_Varibles\02_Varibles\obj\Debug\02_Varibles.csproj.AssemblyReference.cache
+C:\Users\PC\OneDrive\Documents\Visual Studio 2021\02_Varibles\02_Varibles\obj\Debug\02_Varibles.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Documents\Visual Studio 2021\02_Varibles\02_Varibles\obj\Debug\02_Varibles.exe
+C:\Users\PC\OneDrive\Documents\Visual Studio 2021\02_Varibles\02_Varibles\obj\Debug\02_Varibles.pdb
